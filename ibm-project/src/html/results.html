@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quiz results">
+    <title>Quiz Challenge - Results</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="results-page">
+    <div class="results-container">
+        <div class="results-card">
+            <div class="results-header">
+                <div class="results-icon">
+                    <svg id="result-icon" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2">
+                        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                        <polyline points="22 4 12 14.01 9 11.01" />
+                    </svg>
+                </div>
+                <h1 id="result-title">Quiz Complete!</h1>
+                <p id="result-subtitle" class="result-subtitle"></p>
+            </div>
+
+            <div class="score-section">
+                <div class="score-circle">
+                    <svg class="score-ring" width="180" height="180">
+                        <circle class="score-ring-bg" cx="90" cy="90" r="75" stroke-width="10" fill="none" />
+                        <circle id="score-ring-fill" class="score-ring-fill" cx="90" cy="90" r="75" stroke-width="10"
+                            fill="none" />
+                    </svg>
+                    <div class="score-text">
+                        <div class="score-numbers">
+                            <span id="final-score" class="score-number"></span>
+                            <span class="score-divider">/</span>
+                            <span id="total-questions" class="score-total"></span>
+                        </div>
+                        <span class="score-label">Score</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="result-stats">
+                <div class="stat-item">
+                    <div class="stat-icon correct-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                    </div>
+                    <span id="correct-count" class="stat-value"></span>
+                    <span class="stat-label">Correct</span>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon incorrect-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <line x1="18" y1="6" x2="6" y2="18" />
+                            <line x1="6" y1="6" x2="18" y2="18" />
+                        </svg>
+                    </div>
+                    <span id="incorrect-count" class="stat-value"></span>
+                    <span class="stat-label">Incorrect</span>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon accuracy-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                    </div>
+                    <span id="accuracy" class="stat-value"></span>
+                    <span class="stat-label">Accuracy</span>
+                </div>
+            </div>
+
+            <div class="result-actions">
+                <button id="restart-btn" class="btn-primary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
+                        <path d="M21 3v5h-5" />
+                    </svg>
+                    <span>Take Quiz Again</span>
+                </button>
+                <button id="home-btn" class="btn-secondary">
+                    <span>Back to Home</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/results.js"></script>
+</body>
+
+</html>
