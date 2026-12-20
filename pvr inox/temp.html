@@ -1,0 +1,90 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        .sign-in{
+            font-size: 24px;
+            margin-left: -53px;
+            font-weight: 380;
+        }
+        .username{
+            margin-left: -110px;
+            margin-top: 10px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .input{
+            
+            margin-top: 12px;
+        }
+        .btn{
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid mt-5">
+       <div class="d-flex justify-content-center">
+            <div class="border w-25 p-4 text-center w-25">
+                <form action="">
+                    <h2 class="sign-in">
+                        Sign in or create account
+                    </h2>
+                    <label for="" class="username">
+                        Enter mobile number or email
+                    </label><br>
+                    <input type="text" class="input w-100"><br>
+                    <button class="btn btn-warning w-100 rounded-5">Continue</button>  
+                    <div style="font-size: 13px; margin-top: 15px; text-align: start;">
+                        By continuing, you agree to Amazon's <a href="" style="font-size: 13px;">Conditions <br>of Use</a> and <a href="">Privacy Notice</a>. <br>
+                    </div>
+                    <span style="font-size: 13px; text-align: start; display: block; margin-top: 15px;">
+                        <a href="">Need help?</a>
+                    </span>
+                    <hr>
+                    <span style="font-size: 14px; font-weight: 550; text-align: start; display: block; margin-top: 15px;">
+                        Buying for work?
+                    </span><br>
+                    <a href="" style="font-size: 14px; text-align: start; display: block; margin-top: -15px;">Create a free business account</a>
+                </form>
+            </div>
+        </div> 
+    </div>
+    <div class="bg-danger pb-2">
+        <div class="btn-toolbar justify-content-between" role="toolbar" aria-label="Toolbar with button groups">
+  <div class="btn-group me-2" role="group" aria-label="First group">
+    <button type="button" class="btn btn-danger">home</button>
+    <button type="button" class="btn btn-danger">pages</button>
+    <button type="button" class="btn btn-danger">about us</button>
+    <button type="button" class="btn btn-danger">contact</button>
+  </div>
+  <div class="btn-group me-2" role="group" aria-label="Second group">
+    <button type="button" class="btn btn-danger bi bi-search"></button>
+    <button type="button" class="btn btn-danger bi bi-person"></button>
+    <button type="button" class="btn btn-danger bi bi-cart"></button>
+  </div>
+</div>
+    </div>
+    <div class="btn-group" role="group" aria-label="Button group with nested dropdown">
+  
+  <div class="btn-group btn-toolbar mb-3 ms-5 mt-5" role="group">
+    <button type="button" class="btn btn-primary dropdown-toggle mb-1" data-bs-toggle="dropdown" aria-expanded="false">
+      all
+    </button>
+    <ul class="dropdown-menu">
+      <li><a class="dropdown-item" href="#">Dropdown</a></li>
+      <li><a class="dropdown-item" href="#">Dropdown</a></li>
+    </ul>
+    <div class="input-group ms-5">
+    <div class="input-group-text" id="btnGroupAddon">@</div>
+    <input type="text" class="form-control" placeholder="Input group example" aria-label="Input group example" aria-describedby="btnGroupAddon">
+  </div>
+  </div>
+</div>
+</body>
+</html>

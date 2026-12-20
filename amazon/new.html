@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+    <style type="text/css">
+        .women-fashion {
+            background-image: url(public/images/women.jpg);
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0.5;
+        }
+
+        .women-fashion:hover {
+            opacity: 1.0;
+        }
+
+        .men-fashion {
+            background-image: url(public/images/menfashion.jpeg);
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0.5;
+        }
+
+        .men-fashion:hover {
+            opacity: 1.0;
+        }
+
+        .kids-fashion:hover {
+            opacity: 1.0;
+        }
+
+        .kids-fashion {
+            background-image: url(public/images/kidfashion.jpeg);
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            opacity: 0.5;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 4fr 4fr 4fr;
+            grid-gap: 15px;
+        }
+
+        .card {
+            height: 350px;
+        }
+
+        button {
+            height: 20px;
+            width: 150px;
+            background-color: white;
+            border: none;
+            margin-top: 100px;
+        }
+
+        .card-header {
+            font-weight: bold;
+            color: white;
+            font-size: 25px;
+            text-shadow: 1px 1px 1px black;
+            margin-top: 100px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <main>
+        <div class="women-fashion">
+            <div class="card">
+                <div class="card-header">
+                    <p>
+                        WOMEN
+                    </p>
+                </div>
+                <div class="card-footer">
+                    <button>SHOP WOMEN <span class="bi bi-arrow-right"></span></button>
+                </div>
+            </div>
+        </div>
+        <div class="men-fashion">
+            <div class="card">
+                <div class="card-header">
+                    <p>
+                        MEN
+                    </p>
+                </div>
+                <div class="card-footer">
+                    <button>SHOP MEN <span class="bi bi-arrow-right"></span></button>
+                </div>
+            </div>
+        </div>
+        <div class="kids-fashion">
+            <div class="card">
+                <div class="card-header">
+                    <p>
+                        KIDS
+                    </p>
+                </div>
+                <div class="card-footer">
+                    <button>SHOP KIDS <span class="bi bi-arrow-right"></span></button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <img srcset="" 
+        crossorigin="anonymous|use-credentials" 
+        decoding="async|auto|sync">
+</body>
+
+</html>

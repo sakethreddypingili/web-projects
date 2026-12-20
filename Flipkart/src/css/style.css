@@ -1,0 +1,236 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+header {
+    display: flex;
+    gap: 40px;
+    background-color: rgb(253, 252, 252);
+}
+header img {
+    display: block;
+    object-fit: contain;
+    vertical-align: middle;
+    margin-left: 1em;
+    margin-top: 0.2em;  
+}
+.header-links {
+  display: flex;
+  align-items: center;
+  gap: 2.5em; 
+}
+
+.header-links nav {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+  cursor: pointer;
+}
+
+.header-links .seller-icon img {
+  width: 1.2em;
+  height: 1.2em;
+  display: block;
+  object-fit: contain;
+  vertical-align: middle;
+}
+.search-bar {
+    background-color: rgba(240, 245, 255);
+    height: 40px;;
+    width: 665px;
+    display: flex;
+    align-items: center;
+    border-radius: 0.5em;
+    padding-left: 10px;
+    margin-top: 5px;
+    block-size: 40px;
+}
+.search-bar input {
+    width: 630px;
+    height: 40px;
+    border: none;
+    background-color: rgba(240, 245, 255);
+    outline: none;
+}
+nav span {
+    font-size: 1.2em;
+    font-weight: 500;
+}
+img {
+    font-size: 1.2em;
+    font-weight: 500;
+}
+.bi-person-circle .bi-cart3 span>img .more {
+    padding-left: 3px;
+}
+ul {
+    list-style: none !important;
+    margin:0px;
+    padding:0px;
+}
+footter {
+    display: grid;
+    grid-template-columns: 3fr 3fr 3fr 3fr;
+    color: white;
+    background-color: black;
+    padding-left:25px;
+    padding-top:20px;
+    padding-bottom:20px;
+    margin-top: 400px;
+    margin-bottom: 0px;
+
+}
+ul {
+    padding-top:3px;
+}
+.footter-tittle {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: rgb(165, 165, 165);
+}
+.footter-content {
+    font-size:12px;
+    font-weight: bold;
+    color: white;
+}
+div {
+    column-gap: 3px;
+    display: block;
+}
+main{
+    margin: 100px 50px 0px 260px;
+}
+.product-card-1{
+    display: grid;
+    grid-template-columns: repeat(3, 4fr);
+    gap: 10px;
+    border: 1px solid rgb(221, 219, 219);
+    border-radius: 5px;
+    padding: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.product-image{
+    width: 160px;
+    height: 200px;
+    margin: 0px 0px 0px 40px;
+}
+.product-details{
+    margin: 0px 0px 0px -150px;
+}
+.product-title{
+font-size: 19px;    
+font-weight: 600;
+margin-bottom: 5px;
+}
+.product-rating{
+ background-color: green;
+ text-align: center;
+ font-size: 12px;
+ color: white;
+ font-weight: 580;
+    border-radius: 3px;
+padding: 2px 3px 2px 6px;
+margin-left: 1px;;
+}
+.bi-star-fill{
+    color: white;
+}
+.product-reviews{
+     color: grey;
+    font-size: 13px;
+    font-weight: 600;
+    margin-left: 5px;
+}
+.product-features{
+    margin: 15px 0px 0px 15px;
+    list-style-type: disc;
+    line-height: 24px;
+    font-size: 13px;
+}
+ol li::marker {
+    color: grey;
+    font-size: 12px;
+}
+.oll {
+  list-style-position: inside;
+  margin: 0;
+  padding: 0;
+}
+
+.oll li {
+  border: 1px solid black;
+  
+  padding: 8px;
+
+  margin-bottom: 5px;
+}
+
+.oll{
+    list-style-type: box;
+}
+.oll li::marker{
+    color: grey;
+
+}
+.product-price{
+font-size: 23px;
+font-weight: 599;
+}
+.assured-badge{
+width: 65px;
+margin-left: 1px;
+}
+.original-price{
+font-size: 15px;
+color: grey;
+text-decoration: line-through;
+margin-left: 2px;
+margin-top: 10px;
+}
+.discount{
+font-size: 16px;
+color: green;
+font-weight: 550;
+line-height: 25px;
+}
+.stock-info{
+font-size: 12px;
+font-weight: 599;
+color: rgb(175, 0, 0);
+}
+.bi-heart-fill{
+    color: rgb(189, 187, 187);
+    position: relative;
+    margin-left: 210px;
+    bottom: 190px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: -6px;
+}   
+.product-image-container{
+    display: flex;
+    flex-direction: column;
+}
+.bank-offer{
+font-size: 13px;
+font-weight: 599;
+color: green;
+line-height: 20px;
+}
+.div-3{
+    margin-top: 5px;
+    margin-left: 40px;
+}
+.ull {
+    background-color: white;
+    color: green;
+    bottom: 400px;
+    right: 10px;
+    position: fixed;
+}
+li{
+    margin-bottom: 10px;
+}

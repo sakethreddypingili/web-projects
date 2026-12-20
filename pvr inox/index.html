@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>PVR Header Clone</title>
+		<link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+		<link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.css">
+		<link rel="stylesheet" href="./src/css/style.css">
+		<script>
+			function showForm(page) {
+				document.getElementById("aa").src = page;
+			    }
+			document.addEventListener("DOMContentLoaded", () => {
+				const buttons = document.querySelectorAll(".toggle-button[data-page]");
+				buttons.forEach((button) => {
+					button.addEventListener("click", (event) => {
+						buttons.forEach((btn) => btn.classList.remove("selected"));
+						event.currentTarget.classList.add("selected");
+						const page = event.currentTarget.getAttribute("data-page");
+						if (page) {
+							showForm(page);
+						}
+					});
+				});
+			});
+		</script>
+	</head>
+	<body class="d-flex flex-column vh-100">
+		<header>
+			<div class="container-fluid px-0">
+				<div class="d-flex align-items-center justify-content-center py-3 gap-2 gap-xl-3" style="max-width:1300px; margin:auto">
+					<img src="https://originserver-static1-uat.pvrcinemas.com/pvrcms/pvrinox/Logo/2025/PVR_logo_20250529.png" class="header-logo me-2">
+					<button class="toggle-button nav-btn btn btn-light d-flex align-items-center px-3 me-1 selected" data-page="home.html" type="button">
+						<i class="bi bi-house-door me-2"></i> Home </button>
+					<button class="toggle-button nav-btn btn btn-light d-flex align-items-center px-3 me-1" data-page="showtimings.html" type="button">
+						<i class="bi bi-ticket-perforated-fill me-2"></i> Showtimings </button>
+					<button class="toggle-button nav-btn btn  d-flex align-items-center px-3 me-1" data-page="cinemas.html" type="button">
+						<i class="bi bi-collection-play me-2"></i> Cinemas </button>
+					<button class="toggle-button nav-btn btn btn-light d-flex align-items-center px-3 me-1" data-page="offers.html" type="button">
+						<i class="bi bi-percent me-2"></i> Offers </button>
+					<button class="toggle-button nav-btn btn btn-light d-flex align-items-center px-3 me-1" data-page="investor.html" type="button">
+						<i class="bi bi-graph-up me-2"></i> Investor Section </button>
+					<button class="toggle-button nav-btn btn d-flex align-items-center px-3 me-1" style="font-weight: 500;" data-page="passport.html" type="button">
+						<i class="bi bi-star me-2"></i> Passport </button>
+					<button class="toggle-button menu-btn nav-btn btn d-flex align-items-center px-4 me-2" style="font-weight: 500; background: #ffffff;" type="button">
+						<i class="bi bi-list me-2"></i> More <i class="bi bi-caret-down-fill ms-1"></i>
+					</button>
+					<div class="ms-auto d-flex align-items-center gap-2">
+						<div class="header-search input-group rounded-3 border bg-white" style="height: 40px; width: 175px">
+							<span class="input-group-text bg-white border-0">
+								<i class="bi bi-search"></i>
+							</span>
+							<input type="text" class="form-control border-0 ps-1" placeholder="Search..." style="font-size: 1rem" />
+						</div>
+						<div class="header-location d-flex align-items-center rounded-3 border px-3" style="height: 40px; background: #fff; font-size: 1rem">
+							<i class="bi bi-geo-alt me-1"></i> Bengaluru <i class="bi bi-caret-down-fill ms-2" style="font-size: 13px"></i>
+						</div>
+						<button class="toggle-button login-btn btn d-flex align-items-center mx-1" id="button-login" type="button">
+							<i class="bi bi-person me-2 rounded-circle bg-dark text-white p-1"></i> Login </button>
+					</div>
+				</div>
+			</div>
+		</header>
+		<main class="flex-grow-1">
+			<iframe src="home.html" frameborder="0" id="aa" class="main-iframe" style="border: none" title="Content frame"></iframe>
+		</main>
+		<h1>
+			<a href="#index">hrll</a>
+		</h1>
+	</body>
+</html>
